@@ -884,7 +884,8 @@ export class SkyEngine {
   }
 
   getSensorStatus(): SensorStatus {
-    return this.lastSensorStatus ?? this.sensors.getStatus();
+    this.lastSensorStatus = this.sensors.getStatus();
+    return this.lastSensorStatus;
   }
 
   recenterSensors(): void {

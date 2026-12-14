@@ -11,6 +11,7 @@ import { CalibrationSheet } from './ui/CalibrationSheet';
 import { CreditsSheet } from './ui/CreditsSheet';
 import { DetailSheet } from './ui/DetailSheet';
 import { IconCamera, IconCompass, IconSettings } from './ui/Icons';
+import { LookModeSwitch } from './ui/LookModeSwitch';
 import { LocationSheet } from './ui/LocationSheet';
 import { PermissionGate } from './ui/PermissionGate';
 import { QuickTargets } from './ui/QuickTargets';
@@ -93,6 +94,7 @@ export default function App() {
                 <StatusBar />
               </div>
               <div className="bottom-chrome" ref={chromeRef}>
+                <LookModeSwitch />
                 <QuickTargets engine={engine} />
               </div>
             </div>
